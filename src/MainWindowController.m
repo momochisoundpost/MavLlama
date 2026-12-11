@@ -252,7 +252,7 @@
 
     [v addSubview:[self makeLabel:NSMakeRect(320, 398, 55, 18) text:@"Family:" bold:NO size:12]];
     self.familyPopup = [[NSPopUpButton alloc] initWithFrame:NSMakeRect(376, 394, 130, 26) pullsDown:NO];
-    [self.familyPopup addItemsWithTitles:@[@"All", @"Gemma", @"DeepSeek", @"Qwen", @"Llama", @"Phi", @"SmolLM", @"Local"]];
+    [self.familyPopup addItemsWithTitles:@[@"All", @"Gemma", @"DeepSeek", @"Qwen", @"Llama", @"Dolphin", @"Phi", @"SmolLM", @"Local"]];
     [self.familyPopup setTarget:self];
     [self.familyPopup setAction:@selector(filterChanged:)];
     [v addSubview:self.familyPopup];

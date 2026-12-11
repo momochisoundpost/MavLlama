@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-10",
   "models": [
     {
       "id": "smollm2-360m-instruct",
@@ -29,6 +29,20 @@
       "paramsTotal": "0.5B",
       "paramsActive": "0.5B",
       "notes": "Snappy starter (~18-22 tok/s on Sandy Bridge i7); great for instant chat tests."
+    },
+    {
+      "id": "qwen3.5-0.8b-abliterated",
+      "name": "Qwen3.5 0.8B Abliterated",
+      "family": "Qwen",
+      "quant": "Q4_K_M",
+      "filename": "Huihui-Qwen3.5-0.8B-abliterated.Q4_K_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-0.8B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-0.8B-abliterated.Q4_K_M.gguf",
+      "sizeBytes": 527503840,
+      "minRAMGB": 4,
+      "architecture": "dense",
+      "paramsTotal": "0.8B",
+      "paramsActive": "0.8B",
+      "notes": "Uncensored abliterated Qwen3.5 0.8B for 4 GB+ Core 2 Duo and Core i-series Macs."
     },
     {
       "id": "qwen3.5-0.8b",
@@ -73,6 +87,20 @@
       "notes": "Meta's compact 1B instruction model for 4 GB+ Mavericks Macs."
     },
     {
+      "id": "dolphin3.0-llama3.2-1b",
+      "name": "Dolphin 3.0 Llama 3.2 1B (Uncensored)",
+      "family": "Dolphin",
+      "quant": "Q4_K_M",
+      "filename": "Dolphin3.0-Llama3.2-1B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/Dolphin3.0-Llama3.2-1B-GGUF/resolve/main/Dolphin3.0-Llama3.2-1B-Q4_K_M.gguf",
+      "sizeBytes": 807697440,
+      "minRAMGB": 4,
+      "architecture": "dense",
+      "paramsTotal": "1B",
+      "paramsActive": "1B",
+      "notes": "Uncensored Dolphin 3.0 fine-tune on Llama 3.2 1B; runs briskly on 4 GB+ Macs."
+    },
+    {
       "id": "deepseek-r1-distill-qwen-1.5b",
       "name": "DeepSeek-R1 Distill Qwen 1.5B",
       "family": "DeepSeek",
@@ -85,6 +113,20 @@
       "paramsTotal": "1.5B",
       "paramsActive": "1.5B",
       "notes": "Compact DeepSeek-R1 reasoning model with visible chain-of-thought."
+    },
+    {
+      "id": "qwen3.5-2b-abliterated",
+      "name": "Qwen3.5 2B Abliterated",
+      "family": "Qwen",
+      "quant": "Q4_K_M",
+      "filename": "Huihui-Qwen3.5-2B-abliterated.Q4_K_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-2B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-2B-abliterated.Q4_K_M.gguf",
+      "sizeBytes": 1270809024,
+      "minRAMGB": 6,
+      "architecture": "dense",
+      "paramsTotal": "2B",
+      "paramsActive": "2B",
+      "notes": "Uncensored abliterated Qwen3.5 2B for 6-8 GB Mavericks laptops."
     },
     {
       "id": "qwen3.5-2b",
@@ -129,6 +171,20 @@
       "notes": "Well-rounded Meta 3B assistant for 8 GB+ Macs."
     },
     {
+      "id": "dolphin3.0-llama3.2-3b",
+      "name": "Dolphin 3.0 Llama 3.2 3B (Uncensored)",
+      "family": "Dolphin",
+      "quant": "Q4_K_M",
+      "filename": "Dolphin3.0-Llama3.2-3B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/Dolphin3.0-Llama3.2-3B-GGUF/resolve/main/Dolphin3.0-Llama3.2-3B-Q4_K_M.gguf",
+      "sizeBytes": 2019382400,
+      "minRAMGB": 8,
+      "architecture": "dense",
+      "paramsTotal": "3B",
+      "paramsActive": "3B",
+      "notes": "Uncensored Dolphin 3.0 fine-tune on Llama 3.2 3B for 8 GB+ Macs."
+    },
+    {
       "id": "phi-4-mini-instruct",
       "name": "Phi-4 Mini Instruct (3.8B)",
       "family": "Phi",
@@ -141,6 +197,20 @@
       "paramsTotal": "3.8B",
       "paramsActive": "3.8B",
       "notes": "Microsoft's 3.8B reasoning/coding mini model for 8 GB+ Macs."
+    },
+    {
+      "id": "qwen3.5-4b-abliterated",
+      "name": "Qwen3.5 4B Abliterated",
+      "family": "Qwen",
+      "quant": "Q4_K_M",
+      "filename": "Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-4B-abliterated.Q4_K_M.gguf",
+      "sizeBytes": 2707514688,
+      "minRAMGB": 8,
+      "architecture": "dense",
+      "paramsTotal": "4B",
+      "paramsActive": "4B",
+      "notes": "Uncensored abliterated Qwen3.5 4B assistant for 8 GB+ Mavericks machines."
     },
     {
       "id": "qwen3.5-4b",
@@ -185,6 +255,20 @@
       "notes": "Mid-size DeepSeek-R1 reasoning model for 12-16 GB RAM Macs."
     },
     {
+      "id": "dolphin3.0-llama3.1-8b",
+      "name": "Dolphin 3.0 Llama 3.1 8B (Uncensored)",
+      "family": "Dolphin",
+      "quant": "Q4_K_M",
+      "filename": "Dolphin3.0-Llama3.1-8B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/dphn/Dolphin3.0-Llama3.1-8B-GGUF/resolve/main/Dolphin3.0-Llama3.1-8B-Q4_K_M.gguf",
+      "sizeBytes": 4920745856,
+      "minRAMGB": 12,
+      "architecture": "dense",
+      "paramsTotal": "8B",
+      "paramsActive": "8B",
+      "notes": "Flagship uncensored Dolphin 3.0 8B general assistant for 12-16 GB RAM Macs."
+    },
+    {
       "id": "gemma-4-e4b-it",
       "name": "Gemma 4 E4B Instruct",
       "family": "Gemma",
@@ -197,6 +281,34 @@
       "paramsTotal": "E4B",
       "paramsActive": "4.5B",
       "notes": "Gemma 4 E4B delivers strong responses on 12-16 GB Macs with snappy token generation."
+    },
+    {
+      "id": "gemma-4-e4b-it-abliterated",
+      "name": "Gemma 4 E4B Instruct Abliterated",
+      "family": "Gemma",
+      "quant": "Q4_K",
+      "filename": "Huihui-gemma-4-E4B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+      "url": "https://huggingface.co/huihui-ai/Huihui-gemma-4-E4B-it-qat-q4_0-unquantized-abliterated-GGUF/resolve/main/Huihui-gemma-4-E4B-it-qat-q4_0-unquantized-abliterated-Q4_K.gguf",
+      "sizeBytes": 5302272352,
+      "minRAMGB": 12,
+      "architecture": "dense",
+      "paramsTotal": "E4B",
+      "paramsActive": "4.5B",
+      "notes": "Uncensored abliterated Gemma 4 E4B for 12-16 GB Macs with snappy CPU generation."
+    },
+    {
+      "id": "qwen3.5-9b-abliterated",
+      "name": "Qwen3.5 9B Abliterated",
+      "family": "Qwen",
+      "quant": "Q4_K_M",
+      "filename": "Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-9B-abliterated.Q4_K_M.gguf",
+      "sizeBytes": 5627045248,
+      "minRAMGB": 12,
+      "architecture": "dense",
+      "paramsTotal": "9B",
+      "paramsActive": "9B",
+      "notes": "Uncensored abliterated 9B Qwen3.5 with strong coding and reasoning for 12-16 GB RAM."
     },
     {
       "id": "qwen3.5-9b",
@@ -283,6 +395,20 @@
       "notes": "Mixture-of-Experts (15.7B total / 2.4B active): fits in 16 GB RAM at ~2.4B speed."
     },
     {
+      "id": "gemma-4-26b-a4b-it-abliterated-i1-iq2-m",
+      "name": "Gemma 4 26B-A4B Abliterated (MoE, i1-IQ2_M)",
+      "family": "Gemma",
+      "quant": "i1-IQ2_M",
+      "filename": "Huihui-gemma-4-26B-A4B-it-abliterated.i1-IQ2_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-gemma-4-26B-A4B-it-abliterated-i1-GGUF/resolve/main/Huihui-gemma-4-26B-A4B-it-abliterated.i1-IQ2_M.gguf",
+      "sizeBytes": 10377711552,
+      "minRAMGB": 16,
+      "architecture": "moe",
+      "paramsTotal": "26B",
+      "paramsActive": "4B",
+      "notes": "Uncensored imatrix 26B total / 4B active Gemma 4 MoE: fits 16 GB RAM at ~4B CPU speed."
+    },
+    {
       "id": "qwen3-coder-30b-a3b-ud-iq2-m",
       "name": "Qwen3-Coder 30B-A3B Instruct (MoE, UD-IQ2_M)",
       "family": "Qwen",
@@ -297,6 +423,20 @@
       "notes": "Coding-focused 30B / 3B active MoE squeezed into 16 GB RAM."
     },
     {
+      "id": "dolphin3.0-r1-mistral-24b",
+      "name": "Dolphin 3.0 R1 Mistral 24B (Uncensored)",
+      "family": "Dolphin",
+      "quant": "Q4_K_M",
+      "filename": "cognitivecomputations_Dolphin3.0-R1-Mistral-24B-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF/resolve/main/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-Q4_K_M.gguf",
+      "sizeBytes": 14333925888,
+      "minRAMGB": 24,
+      "architecture": "reasoning",
+      "paramsTotal": "24B",
+      "paramsActive": "24B",
+      "notes": "Uncensored 24B Mistral reasoning model with visible chain-of-thought for 24-32 GB+ Macs."
+    },
+    {
       "id": "qwen3.5-27b",
       "name": "Qwen3.5 27B",
       "family": "Qwen",
@@ -309,6 +449,20 @@
       "paramsTotal": "27B",
       "paramsActive": "27B",
       "notes": "Heavyweight 27B dense Qwen3.5 for 24-32 GB+ iMacs and Mac Pros."
+    },
+    {
+      "id": "gemma-4-26b-a4b-it-abliterated-i1-q4-k-m",
+      "name": "Gemma 4 26B-A4B Abliterated (MoE, i1-Q4_K_M)",
+      "family": "Gemma",
+      "quant": "i1-Q4_K_M",
+      "filename": "Huihui-gemma-4-26B-A4B-it-abliterated.i1-Q4_K_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-gemma-4-26B-A4B-it-abliterated-i1-GGUF/resolve/main/Huihui-gemma-4-26B-A4B-it-abliterated.i1-Q4_K_M.gguf",
+      "sizeBytes": 16796011968,
+      "minRAMGB": 24,
+      "architecture": "moe",
+      "paramsTotal": "26B",
+      "paramsActive": "4B",
+      "notes": "Uncensored 4-bit imatrix Gemma 4 26B-A4B MoE for 24-32 GB+ Macs and Mac Pros."
     },
     {
       "id": "gemma-4-26b-a4b-it-q4-k-m",
@@ -351,6 +505,20 @@
       "paramsTotal": "30B",
       "paramsActive": "3B",
       "notes": "4-bit 30B/3B active coding MoE for 24+ GB iMacs and Mac Pros."
+    },
+    {
+      "id": "qwen3.5-35b-a3b-abliterated-q4-k-m",
+      "name": "Qwen3.5 35B-A3B Abliterated (MoE, Q4_K_M)",
+      "family": "Qwen",
+      "quant": "Q4_K_M",
+      "filename": "Huihui-Qwen3.5-35B-A3B-abliterated.Q4_K_M.gguf",
+      "url": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-35B-A3B-abliterated-GGUF/resolve/main/Huihui-Qwen3.5-35B-A3B-abliterated.Q4_K_M.gguf",
+      "sizeBytes": 21169118016,
+      "minRAMGB": 32,
+      "architecture": "moe",
+      "paramsTotal": "35B",
+      "paramsActive": "3B",
+      "notes": "Uncensored abliterated 35B total / 3B active Qwen3.5 MoE for 32-96 GB Mac Pros."
     },
     {
       "id": "qwen3.5-35b-a3b-q4-k-m",

@@ -245,36 +245,45 @@ static void testCatalogAndFiltering(NSString *catalogPath) {
     NSError *err = nil;
     NSArray *models = [ModelCatalog parseModelsFromData:data error:&err];
     assert(err == nil);
-    assert(models.count == 29);
+    assert(models.count == 41);
 
+    NSMutableSet *seenIds = [NSMutableSet set];
+    NSMutableSet *seenFiles = [NSMutableSet set];
     for (MavModelEntry *m in models) {
         assert(m.name.length > 0);
         assert(m.filename.length > 0);
         assert([m.url hasPrefix:@"https://"]);
         assert(m.sizeBytes > 0);
+        assert(![seenIds containsObject:m.modelId]);
+        assert(![seenFiles containsObject:m.filename]);
+        [seenIds addObject:m.modelId];
+        [seenFiles addObject:m.filename];
     }
 
     // Standard 4 GB Mac only sees models <= 4 GB
     NSArray *filtered4 = [ModelCatalog filterModels:models forRAMGB:4 isMacPro:NO overrideFilter:NO familyFilter:@"All"];
-    assert(filtered4.count == 5);
+    assert(filtered4.count == 7);
     for (MavModelEntry *m in filtered4) {
         assert(m.minRAMGB <= 4);
     }
 
     // Mac Pro lifts all RAM restrictions even with 4 GB
     NSArray *macProAll = [ModelCatalog filterModels:models forRAMGB:4 isMacPro:YES overrideFilter:NO familyFilter:@"All"];
-    assert(macProAll.count == 29);
+    assert(macProAll.count == 41);
 
     // Explicit override lifts restrictions
     NSArray *overrideAll = [ModelCatalog filterModels:models forRAMGB:4 isMacPro:NO overrideFilter:YES familyFilter:@"All"];
-    assert(overrideAll.count == 29);
+    assert(overrideAll.count == 41);
 
     // Family filtering
     NSArray *gemma16 = [ModelCatalog filterModels:models forRAMGB:16 isMacPro:NO overrideFilter:NO familyFilter:@"Gemma"];
-    assert(gemma16.count == 5); // 3-1B, 4-E2B, 4-E4B, 3-12B, 4-26B-A4B-IQ2_M
+    assert(gemma16.count == 7); // 3-1B, 4-E2B, 4-E4B, 4-E4B-abliterated, 3-12B, 4-26B-A4B-IQ2_M, 4-26B-A4B-abliterated-IQ2_M
 
     NSArray *deepseekMacPro = [ModelCatalog filterModels:models forRAMGB:16 isMacPro:YES overrideFilter:NO familyFilter:@"DeepSeek"];
     assert(deepseekMacPro.count == 4); // R1-1.5B, R1-8B, R1-14B, V2-Lite MoE
+
+    NSArray *dolphinMacPro = [ModelCatalog filterModels:models forRAMGB:16 isMacPro:YES overrideFilter:NO familyFilter:@"Dolphin"];
+    assert(dolphinMacPro.count == 4); // 3.0-1B, 3.0-3B, 3.0-8B, 3.0-R1-24B
 
     NSLog(@"PASS: testCatalogAndFiltering");
 }
